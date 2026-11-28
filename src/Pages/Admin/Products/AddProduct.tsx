@@ -104,7 +104,7 @@ return (
               <img
                 src={previewUrl}
                 alt="Product preview"
-                className="w-24 h-24 object-cover rounded-lg border border-gray-200 shadow-sm"
+                className="w-24 h-24 object-contain rounded-lg border border-gray-200 shadow-sm"
               />
             ) : (
               <div className="w-24 h-24 rounded-lg bg-gray-200 flex items-center justify-center text-gray-400 text-xs text-center p-2">
