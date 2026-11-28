@@ -231,9 +231,15 @@ export function Navbar({
               </NavLink>
             </>
           )}
-          <Link
+          <NavLink
             to="/cart"
-            className="relative p-2.5 rounded-xl text-gray-700 hover:bg-gray-100 transition"
+            className={({ isActive }) =>
+              `block px-3 py-2.5 rounded-lg text-sm font-medium ${
+                isActive
+                  ? "bg-blue-50 text-blue-600"
+                  : "text-gray-700 hover:bg-gray-50"
+              }`
+            }
             aria-label="Shopping Cart"
           >
             <svg
@@ -254,7 +260,7 @@ export function Navbar({
                 {cartCount}
               </span>
             )}
-          </Link>
+          </NavLink>
           {isAuthenticated ? (
             <>
               <NavLink
