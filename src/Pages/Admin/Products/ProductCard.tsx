@@ -9,7 +9,9 @@ export function ProductCard({ product }: ProductCardProps) {
   const inStock = (product.quantity ?? 0) > 0;
 
   return (
-    <div className="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col overflow-hidden">
+    <Link
+    to={`/product/${product.id}`}
+    className="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col overflow-hidden">
       {/* Image Section */}
       <div className="relative h-56 w-full bg-gray-100 overflow-hidden">
         {product.image_url ? (
@@ -74,6 +76,6 @@ export function ProductCard({ product }: ProductCardProps) {
           </Link>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
