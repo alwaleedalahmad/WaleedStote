@@ -257,7 +257,7 @@ export function Navbar({
             </svg>
             <div className="relative">
               {cartCount > 0 && (
-              <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-blue-600 text-white text-[11px] font-bold flex items-center justify-center shadow-sm">
+              <span className=" w-5 h-5 rounded-full bg-blue-600 text-white text-[11px] font-bold flex items-center justify-center shadow-sm">
                 {cartCount}
               </span>
             </div>
