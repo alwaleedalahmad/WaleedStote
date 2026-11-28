@@ -1,20 +1,24 @@
-import './App.css'
-import { BrowserRouter , Route, Routes } from 'react-router-dom'
-import AddProduct from './Pages/Admin/Products/AddProduct';
-import { ProductsList } from './Pages/Admin/Products/ProductList'
-import { Navbar } from './Pages/Components/Navbar';
-import { ProductDetails } from './Pages/Admin/Products/ProductDetails';
-import { Dashboard } from './Pages/Admin/Dashboard';
-import { EditProduct } from './Pages/Admin/Products/EidtProduct';
-import { Statistics } from './Pages/Admin/Products/Statistics';
-import { AuthProvider, useAuth } from './Auth/AuthContext';
-import { AuthPage } from './Auth/AuthPage';
-import { ProtectedRoute } from './Pages/Components/ProtectedRoute';
-import { Profile } from './Pages/Users/Profile';
-import { Cart } from './Pages/cart/Cart';
+import "./App.css";
+import {
+  BrowserRouter,
+  Route,
+  Routes,
+} from "react-router-dom";
+import AddProduct from "./Pages/Admin/Products/AddProduct";
+import { ProductsList } from "./Pages/Admin/Products/ProductList";
+import { Navbar } from "./Pages/Components/Navbar";
+import { ProductDetails } from "./Pages/Admin/Products/ProductDetails";
+import { Dashboard } from "./Pages/Admin/Dashboard";
+import { EditProduct } from "./Pages/Admin/Products/editProduct";
+import { Statistics } from "./Pages/Admin/Products/Statistics";
+import { AuthProvider, useAuth } from "./Auth/AuthContext";
+import { AuthPage } from "./Auth/AuthPage";
+import { ProtectedRoute } from "./Pages/Components/ProtectedRoute";
+import { Profile } from "./Pages/Users/Profile";
+import { Cart } from "./Pages/cart/Cart";
 function App() {
   function AppContent() {
-    const { user, signOut , isAdmin} = useAuth();
+    const { user, signOut, isAdmin } = useAuth();
 
     return (
       <>
@@ -31,7 +35,7 @@ function App() {
             path="/product/:id"
             element={<ProductDetails />}
           />
-          <Route path="/cart" element={<Cart/>} />
+          <Route path="/cart" element={<Cart />} />
           <Route path="/login" element={<AuthPage />} />
 
           {/* صفحات محمية تتطلب تسجيل الدخول */}
@@ -90,4 +94,4 @@ function App() {
   );
 }
 
-export default App
+export default App;
