@@ -1,4 +1,3 @@
-import React from "react";
 import type { Product } from "./productsSlice";
 import { Link } from "react-router-dom";
 

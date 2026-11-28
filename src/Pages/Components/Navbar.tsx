@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { useAppSelector } from "../../hooks";
 import { useCartCount } from "../cart/cartSlice";
