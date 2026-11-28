@@ -9,7 +9,7 @@ import { ProductsList } from "./Pages/Admin/Products/ProductList";
 import { Navbar } from "./Pages/Components/Navbar";
 import { ProductDetails } from "./Pages/Admin/Products/ProductDetails";
 import { Dashboard } from "./Pages/Admin/Dashboard";
-import { EditProduct } from "./Pages/Admin/Products/editProduct";
+import { EditProduct } from "./Pages/Admin/Products/EidtProduct";
 import { Statistics } from "./Pages/Admin/Products/Statistics";
 import { AuthProvider, useAuth } from "./Auth/AuthContext";
 import { AuthPage } from "./Auth/AuthPage";
