@@ -68,6 +68,24 @@ export function Navbar({
             <NavLink to="/" className={navLinkClass}>
               Home
             </NavLink>
+
+            {isAdmin && (
+              <>
+                <NavLink
+                  to="/Dashboard"
+                  className={navLinkClass}
+                >
+                  Dashboard
+                </NavLink>
+                <NavLink
+                  to="/statistics"
+                  className={navLinkClass}
+                >
+                  statistics
+                </NavLink>
+              </>
+            )}
+
             <Link
               to="/cart"
               className="relative p-2.5 rounded-xl text-gray-700 hover:bg-gray-100 transition"
@@ -92,22 +110,6 @@ export function Navbar({
                 </span>
               )}
             </Link>
-            {isAdmin && (
-              <>
-                <NavLink
-                  to="/Dashboard"
-                  className={navLinkClass}
-                >
-                  Dashboard
-                </NavLink>
-                <NavLink
-                  to="/statistics"
-                  className={navLinkClass}
-                >
-                  statistics
-                </NavLink>
-              </>
-            )}
 
             {isAuthenticated ? (
               <>
