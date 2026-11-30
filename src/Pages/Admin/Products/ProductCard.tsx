@@ -63,7 +63,7 @@ export function ProductCard({ product }: ProductCardProps) {
             </span>
             <span className="text-xl font-extrabold text-gray-900">
               {product.price !== null
-                ? `$${product.price.toFixed(2)}`
+                ? `${product.price.toFixed(2)}EG`
                 : "N/A"}
             </span>
           </div>
