@@ -70,6 +70,7 @@ const filteredProducts = useMemo(() => {
       dir="ltr"
       className="min-h-screen bg-slate-50 py-10 px-4 sm:px-6 lg:px-8"
     >
+      <span></span>
       <div className="max-w-7xl mx-auto">
         {/* Header & Search */}
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
